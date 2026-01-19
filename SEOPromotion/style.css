@@ -1,0 +1,28 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333333;
+    text-align: center;
+}
+
+/* Social Media Icons */
+.social-icons {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.social-icons img {
+    width: 24px;
+    margin: 0 10px;
+    transition: transform 0.25s ease-in-out;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+}
